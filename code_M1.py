@@ -72,3 +72,5 @@ print(text)
 
 # Wait for a key press to close the displayed images:
 cv2.waitKey(0)
+cv2.destroyAllWindows()   # Closes all OpenCV windows
+sys.exit()                # Cleanly exits the script
